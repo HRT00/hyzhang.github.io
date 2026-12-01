@@ -114,7 +114,7 @@ window.siteData = {
     }
   ],
   news: [
-    { date: "2026-12", icon: "🎉", text: "Four papers were accepted by AAAI 2027, including two papers on Cross-View Geo-Localization." },
+    { date: "2026-12", icon: "🎉", text: "Four papers were accepted by AAAI 2027, including two papers (RSGeo and GEAR) on Cross-View Geo-Localization." },
     {date: "2026-09", icon: "🚀", text: "We have released a [&nbsp;Repository](https://github.com/ISChenawei/Awesome-Cross-View-Geo-localization) about Awesome Cross-View Geo-Localization"},
     { date: "2026-08", icon: "🎊", text: "One paper about Generalizable Vehicle ReID was accepted by IEEE TIP journal." },
     { date: "2026-07", icon: "🎊", text: "Two papers about LLM4Radar were accepted by IEEE TMC and TAES journals." },
