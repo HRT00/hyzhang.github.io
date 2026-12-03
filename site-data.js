@@ -8,7 +8,7 @@ window.siteData = {
   email: "hongyangzhang1@link.cuhk.edu.cn",
   avatarText: "HZ",
   avatarImage: "images/hongyang-zhang.webp",
-  lastUpdated: "December 2, 2026",
+  lastUpdated: "December 3, 2026",
   interests: [
     "GeoAI",
     "Multi-modal Perception & Reasoning",
@@ -25,6 +25,23 @@ window.siteData = {
     " Previously, I was a Master student at Xiamen University (XMU) with <a href=\"https://xmu-smartdsp.github.io/\"><strong>SmartDSP</strong></a>, supervised by <a href=\"https://scholar.google.com/citations?user=FN2F7ZYAAAAJ&hl=en\"><strong>Prof. Xinghao Ding</strong></a>. I also conducted a research internship about Smart City@Terminus in 2024, collaborating with <a href=\"https://scholar.google.com/citations?user=6G-l4o0AAAAJ&hl=en&oi=ao\"><strong>Prof. Xian-Sheng Hua</strong></a> (IEEE Fellow).",
   ],
   publications: [
+    {
+      topic: "Cross-View Geo-Localization",
+      title: "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
+      authors: "Hongyang Zhang, Hongrui Yin, Maonan Wang, Ziyi Wang, Man On Pun",
+      authorLinks: [
+        { name: "Hongyang Zhang", href: "https://openreview.net/profile?id=~Hongyang_Zhang15" },
+        { name: "Hongrui Yin", href: "https://openreview.net/profile?id=~Hongrui_Yin1" },
+        { name: "Maonan Wang", href: "https://openreview.net/profile?id=~Maonan_Wang1" },
+        { name: "Ziyi Wang", href: "https://openreview.net/profile?id=~Ziyi_Wang13" },
+        { name: "Man On Pun", href: "https://openreview.net/profile?id=~Man_On_Pun1" }
+      ],
+      venue: "AAAI 2027 (Accepted)",
+      year: "2027",
+      type: "Conference",
+      selected: true,
+      description: "GEAR is a training-free framework that uses uncertainty-guided evidence fusion and vision-language agent reasoning to rerank candidate matches for robust ground-to-satellite geo-localization under limited fields of view."
+    },
     {
       image: "images/publications/geolink-poster.webp",
       imageAlt: "GeoLink poster",
