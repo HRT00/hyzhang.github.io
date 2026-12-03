@@ -27,7 +27,7 @@ window.siteData = {
   publications: [
     {
       image: "images/publications/gear-framework.png",
-      imageLayout: "wide",
+      imageLayout: "large-thumbnail",
       imageAlt: "GEAR framework: multi-modal reasoning, uncertainty-guided evidence aggregation, and agentic reranking",
       topic: "Cross-View Geo-Localization",
       title: "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
