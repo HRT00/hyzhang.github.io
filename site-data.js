@@ -32,13 +32,6 @@ window.siteData = {
       topic: "Cross-View Geo-Localization",
       title: "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
       authors: "Hongyang Zhang, Hongrui Yin, Maonan Wang, Ziyi Wang, Man On Pun",
-      authorLinks: [
-        { name: "Hongyang Zhang", href: "https://openreview.net/profile?id=~Hongyang_Zhang15" },
-        { name: "Hongrui Yin", href: "https://openreview.net/profile?id=~Hongrui_Yin1" },
-        { name: "Maonan Wang", href: "https://openreview.net/profile?id=~Maonan_Wang1" },
-        { name: "Ziyi Wang", href: "https://openreview.net/profile?id=~Ziyi_Wang13" },
-        { name: "Man On Pun", href: "https://openreview.net/profile?id=~Man_On_Pun1" }
-      ],
       venue: "AAAI 2027 (Accepted, CCF-A)",
       year: "2027",
       type: "Conference",
