@@ -36,11 +36,11 @@ window.siteData = {
         { name: "Ziyi Wang", href: "https://openreview.net/profile?id=~Ziyi_Wang13" },
         { name: "Man On Pun", href: "https://openreview.net/profile?id=~Man_On_Pun1" }
       ],
-      venue: "AAAI 2027 (Accepted)",
+      venue: "AAAI 2027 (Accepted, CCF-A)",
       year: "2027",
       type: "Conference",
       selected: true,
-      description: "GEAR is a training-free framework that uses uncertainty-guided evidence fusion and vision-language agent reasoning to rerank candidate matches for robust ground-to-satellite geo-localization under limited fields of view."
+      description: "GEAR is a training-free Agentic Reranking framework that combines uncertainty-guided evidence fusion with vision-language agent reasoning for robust ground-to-satellite geo-localization under limited fields of view."
     },
     {
       image: "images/publications/geolink-poster.webp",
