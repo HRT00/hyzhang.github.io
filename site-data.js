@@ -149,8 +149,8 @@ window.siteData = {
     "<strong>Merit Student, Xiamen University, 2023</strong>"
   ],
   service: [
-    "Conference Reviewer: AAAI, ACMMM, ICLR",
-    "Journal Reviewer: IEEE TNNLS, IEEE TII, IEEE TAES, IEEE J-STARS, Pattern Recognition Letters."
+    "Conference Reviewer: AAAI, ACMMM, CVPR, ICLR",
+    "Journal Reviewer: IEEE TNNLS, IEEE/CAA JAS, IEEE TII, IEEE TAES, IEEE J-STARS."
   ],
   cv: [
     {
