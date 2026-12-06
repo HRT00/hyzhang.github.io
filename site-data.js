@@ -155,7 +155,7 @@ window.siteData = {
   cv: [
     {
       label: "",
-      text: "Python, MATLAB, PyTorch, LaTeX\nIELTS 6.5 (Speaking: 6.0, Reading: 7.5, Listening: 6.0, Writing: 7.0); CET-4: 587; CET-6: 522"
+      text: "Python, MATLAB, PyTorch, LaTeX\nEnglish (IELTS 6.5; CET-4: 587; CET-6: 522), Mandarin (Native), Hakka (Native), Hokkien (Beginner)"
     }
   ],
   visitorMapHtml: '<a href="https://www.visitordots.com/details/vd_iQqdy-74W_tKhDWHSmEwPy7K" aria-label="View visitor locations and statistics"><img src="https://map.visitordots.com/vmap/174858890885468.png" referrerpolicy="origin" alt="World map of visitor locations" style="display:block;width:100%;max-width:280px;height:auto;border:0"></a>',
