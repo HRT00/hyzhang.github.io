@@ -8,7 +8,7 @@ window.siteData = {
   email: "hongyangzhang1@link.cuhk.edu.cn",
   avatarText: "HZ",
   avatarImage: "images/hongyang-zhang.webp",
-  lastUpdated: "December 9, 2026",
+  lastUpdated: "December 10, 2026",
   interests: [
     "GeoAI",
     "Multi-modal Perception & Reasoning",
