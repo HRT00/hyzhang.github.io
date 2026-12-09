@@ -10,7 +10,7 @@ window.siteData = {
   avatarImage: "images/hongyang-zhang.webp",
   lastUpdated: "December 10, 2026",
   interests: [
-    "GeoAI",
+    "Visual-Language Navigation",
     "Multi-modal Perception & Reasoning",
     "Cross-View Visual Understanding"
   ],
