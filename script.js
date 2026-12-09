@@ -30,7 +30,7 @@
     const body=make('div','publication-body'),title=make('h3'),authors=make('p','meta');body.append(make('p','venue',pub.venue));if(pub.link)title.append(link(pub.title,pub.link));else title.textContent=pub.title;
     const parts=pub.authors.split(data.name);parts.forEach((p,i)=>{authors.append(document.createTextNode(p));if(i<parts.length-1)authors.append(make('span','author-highlight',data.name));});body.append(title,authors);
     if(pub.description)body.append(make('p','description',pub.description));
-    const bottom=make('div','publication-bottom'),links=make('div','publication-links');if(pub.topic)bottom.append(make('span','topic',pub.topic));if(pub.link)links.append(link('Paper ↗',pub.link,'publication-link'));if(pub.code)links.append(link('Code ↗',pub.code,'publication-link'));if(links.childElementCount)bottom.append(links);if(bottom.childElementCount)body.append(bottom);article.append(body);return article;
+    const bottom=make('div','publication-bottom'),links=make('div','publication-links');(pub.topics || (pub.topic ? [pub.topic] : [])).forEach(topic=>bottom.append(make('span','topic',topic)));if(pub.link)links.append(link('Paper ↗',pub.link,'publication-link'));if(pub.code)links.append(link('Code ↗',pub.code,'publication-link'));if(links.childElementCount)bottom.append(links);if(bottom.childElementCount)body.append(bottom);article.append(body);return article;
   }
   data.publications.filter(p=>p.selected).forEach(p=>document.getElementById('selected-publications').append(publication(p)));
   // Parse existing inline Markdown links; keep remaining news text literal.
