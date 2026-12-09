@@ -8,7 +8,7 @@ window.siteData = {
   email: "hongyangzhang1@link.cuhk.edu.cn",
   avatarText: "HZ",
   avatarImage: "images/hongyang-zhang.webp",
-  lastUpdated: "December 3, 2026",
+  lastUpdated: "December 9, 2026",
   interests: [
     "GeoAI",
     "Multi-modal Perception & Reasoning",
@@ -127,16 +127,16 @@ window.siteData = {
     }
   ],
   news: [
-    { date: "2026-12", icon: "🎉", text: "Four papers were accepted by AAAI 2027, including two papers (RSGeo and GEAR) on Cross-View Geo-Localization." },
+    { date: "2026-12", icon: "🎉", text: "Four papers were accepted by [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/), including two papers (RSGeo and GEAR) on Cross-View Geo-Localization." },
     {date: "2026-09", icon: "🚀", text: "We have released a [&nbsp;Repository](https://github.com/ISChenawei/Awesome-Cross-View-Geo-localization) about Awesome Cross-View Geo-Localization"},
     { date: "2026-08", icon: "🎊", text: "One paper about Generalizable Vehicle ReID was accepted by IEEE TIP journal." },
     { date: "2026-07", icon: "🎊", text: "Two papers about LLM4Radar were accepted by IEEE TMC and TAES journals." },
-    { date: "2026-07", icon: "🎉", text: "GeoLink (UAV Cross-View Geo-Localization) was accepted by ACMMM 2026." },
-    { date: "2026-06", icon: "🎊", text: "One paper about Cloud Removal was accepted by ECCV 2026." },
-    { date: "2026-05", icon: "🎉", text: "InfoGeo (UAV Cross-View Geo-Localization) was accepted by ICML 2026." },
-    { date: "2026-03", icon: "🎊", text: "One paper about Satellite Segmentation was accepted by CVPR Findings 2026." },
-    { date: "2026-01", icon: "🎉", text: "RadarPos (Machine Learning for Radar Signal) was accepted by ICASSP 2026." },
-    { date: "2025-09", icon: "🏆", text: "Winning 3rd place in the 7th Large-Scale Video Object Segmentation Challenge, VOS Track (ICCV 2025)." },
+    { date: "2026-07", icon: "🎉", text: "GeoLink (UAV Cross-View Geo-Localization) was accepted by [ACMMM 2026](https://2026.acmmm.org/)." },
+    { date: "2026-06", icon: "🎊", text: "One paper about Cloud Removal was accepted by [ECCV 2026](https://eccv.ecva.net/Conferences/2026)." },
+    { date: "2026-05", icon: "🎉", text: "InfoGeo (UAV Cross-View Geo-Localization) was accepted by [ICML 2026](https://icml.cc/Conferences/2026)." },
+    { date: "2026-03", icon: "🎊", text: "One paper about Satellite Segmentation was accepted by [CVPR Findings 2026](https://cvpr.thecvf.com/Conferences/2026)." },
+    { date: "2026-01", icon: "🎉", text: "RadarPos (Machine Learning for Radar Signal) was accepted by [ICASSP 2026](https://2026.ieeeicassp.org/)." },
+    { date: "2025-09", icon: "🏆", text: "Winning 3rd place in the 7th Large-Scale Video Object Segmentation Challenge, VOS Track ([ICCV 2025](https://iccv.thecvf.com/Conferences/2025))." },
     // { date: "2024-01", icon: "🔥", text: "AIVR-Net (Vehicle Re-identification) was accepted by Knowledge-Based Systems." }
   ],
   honors: [
