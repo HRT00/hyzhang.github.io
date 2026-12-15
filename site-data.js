@@ -150,7 +150,7 @@ window.siteData = {
   ],
   service: [
     "Conference Reviewer: AAAI, ACMMM, CVPR, ICLR",
-    "Journal Reviewer: IEEE TNNLS, IEEE/CAA JAS, IEEE TII, IEEE TAES, IEEE J-STARS, Pattern Recognition Letters."
+    "Journal Reviewer: IEEE TNNLS, IEEE/CAA JAS, IEEE TII, IEEE TAES, IEEE J-STARS, Pattern Recognition, Pattern Recognition Letters."
   ],
   cv: [
     {
