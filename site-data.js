@@ -50,7 +50,8 @@ window.siteData = {
       selected: true,
       description: "Scene-level 3D structure guides cross-view representation learning while preserving a 2D-only inference pipeline.",
       link: "https://arxiv.org/abs/2604.13183",
-      code: "https://github.com/HRT00/GeoLink"
+      code: "https://github.com/HRT00/GeoLink",
+      project: "https://hrt00.github.io/GeoLink/"
     },
     {
       image: "images/publications/infogeo-poster.webp",
@@ -64,6 +65,7 @@ window.siteData = {
       type: "Conference",
       link: "https://openreview.net/pdf?id=v6xrfEjNQv",
       code: "https://github.com/HRT00/Official_InfoGeo",
+      project: "https://hrt00.github.io/Official_InfoGeo/",
       selected: true,
       description: "An information-theoretic object-centric framework for cross-view UAV geo-localization, designed to improve robustness and generalization across regions, viewpoints, and weather conditions."
     },
