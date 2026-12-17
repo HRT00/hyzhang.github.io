@@ -28,3 +28,14 @@ h1,h2,h3{font-family:Inter,"Segoe UI",system-ui,sans-serif;font-weight:750;lette
 
 /* Consistent social icons, with theme-aware monochrome brand marks. */
 .links a{align-items:center;gap:12px;min-height:25px}.links .link-icon{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:0 0 20px;color:var(--muted)}.links .link-icon svg{display:block;width:20px;height:20px}.links a:hover .link-icon{color:var(--accent)}
+
+.university-logo {
+  display: block;
+  width: min(100%, 320px);
+  height: auto;
+  margin-bottom: 18px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
