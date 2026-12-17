@@ -34,36 +34,18 @@ h1,h2,h3{font-family:Inter,"Segoe UI",system-ui,sans-serif;font-weight:750;lette
   width: min(100%, 320px);
   height: auto;
   margin-bottom: 18px;
-  padding: 8px 10px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: transparent;
 }
 
 .visitor-map-link {
-  position: relative;
   max-width: 280px;
 }
 .visitor-map-preview {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 2 / 1;
-  border-radius: 8px;
-  background: var(--tint);
-  color: var(--accent);
-  font-size: 12px;
-}
-.visitor-map-link img {
   display: block;
   width: 100%;
-  position: absolute;
-  inset: 0;
-  opacity: 0;
+  border-radius: 8px;
 }
-.visitor-map-link img.is-loaded {
-  position: relative;
-  opacity: 1;
-}
-.visitor-map-link:has(img.is-loaded) .visitor-map-preview {
-  display: none;
+.visitor-map-caption {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
 }
