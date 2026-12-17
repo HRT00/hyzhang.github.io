@@ -7,11 +7,12 @@
   <meta name="description" content="Academic homepage of Hongyang Zhang. Research in GeoAI, cross-view visual understanding, and multimodal perception and reasoning.">
   <meta name="theme-color" content="#fafaf8">
   <link rel="icon" href="images/favicon-32x32.png">
+  <link rel="preconnect" href="https://map.visitordots.com">
   <link rel="stylesheet" href="styles.css?v=20261206-1">
   <link rel="stylesheet" href="circular-avatar.css?v=20261015-6">
-  <link rel="stylesheet" href="openembed-theme.css?v=20261218-1">
-  <script defer src="site-data.js?v=20261218-1"></script>
-  <script defer src="script.js?v=20261215-1"></script>
+  <link rel="stylesheet" href="openembed-theme.css?v=20261218-2">
+  <script defer src="site-data.js?v=20261218-2"></script>
+  <script defer src="script.js?v=20261218-2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -38,9 +39,12 @@
         <p class="location"><span aria-hidden="true">⌖</span> <span data-field="location"></span></p>
         <div class="profile-focus" id="interests"></div>
         <div class="links" id="links"></div>
-        <section class="visitor-map" id="visitor-map" aria-label="Visitor locations" hidden>
+        <section class="visitor-map" id="visitor-map" aria-label="Visitor locations">
           <h2>Visitors around the world</h2>
-          <div id="visitor-map-widget"></div>
+          <a class="visitor-map-link" href="https://www.visitordots.com/details/vd_iQqdy-74W_tKhDWHSmEwPy7K" target="_blank" rel="noopener noreferrer" aria-label="View visitor locations and statistics">
+            <span class="visitor-map-preview">View visitor statistics ↗</span>
+            <img id="visitor-map-image" src="https://map.visitordots.com/vmap/174858890885468.png" referrerpolicy="origin" decoding="async" alt="">
+          </a>
         </section>
         <p class="profile-updated">Updated <span data-field="lastUpdated"></span></p>
       </div>

@@ -26,11 +26,13 @@
   });
   const scholar=data.links.find(item=>item.label==='Google Scholar');if(scholar)document.getElementById('full-scholar-list').href=scholar.href;
   document.querySelector('[data-contact-link]').href=`mailto:${data.email}`;
-  if(data.visitorMapHtml&&data.visitorMapHtml.trim()){
-    const map=document.getElementById('visitor-map'),widget=document.getElementById('visitor-map-widget');
-    widget.innerHTML=data.visitorMapHtml;
-    widget.querySelectorAll('script').forEach(original=>{const script=document.createElement('script');for(const attr of original.attributes)script.setAttribute(attr.name,attr.value);script.textContent=original.textContent;original.replaceWith(script);});
-    widget.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer';});map.hidden=false;
+  const visitorMapImage = document.getElementById('visitor-map-image');
+  if (visitorMapImage) {
+    const showVisitorMap = () => {
+      if (visitorMapImage.naturalWidth > 0) visitorMapImage.classList.add('is-loaded');
+    };
+    visitorMapImage.addEventListener('load', showVisitorMap, { once: true });
+    if (visitorMapImage.complete) showVisitorMap();
   }
   data.about.forEach(t=>{const p=make('p');p.innerHTML=t;document.getElementById('about-content').append(p);});
   const dialog=document.querySelector('.figure-dialog'),preview=document.getElementById('figure-preview');
