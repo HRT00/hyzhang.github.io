@@ -29,7 +29,7 @@ window.siteData = {
       image: "images/publications/geocore-motivation.png",
       imageLayout: "large-thumbnail",
       imageAlt: "GeoCore motivation and overview, illustrating how scene semantics and regional structure support cross-view retrieval",
-      topics: ["Cross-View Geo-Localization"],
+      topics: ["Sufficient Invariant Learning", "Cross-View Geo-Localization"],
       title: "Beyond Invariance: Learning the Geographic Core for Generalizable Cross-View Geo-Localization",
       authors: "Hongyang Zhang, Maonan Wang, Hongrui Yin, Ziyi Wang, Man On Pun",
       venue: "ICLR 2027 (Accepted, CCF-A)",
