@@ -37,15 +37,29 @@ h1,h2,h3{font-family:Inter,"Segoe UI",system-ui,sans-serif;font-weight:750;lette
 }
 
 .visitor-map-link {
+  position: relative;
   max-width: 280px;
 }
 .visitor-map-preview {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 1;
+  border-radius: 8px;
+  background: var(--tint);
+  color: var(--accent);
+  font-size: 12px;
+}
+.visitor-map-link img {
   display: block;
   width: 100%;
-  border-radius: 8px;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
 }
-.visitor-map-caption {
-  display: block;
-  margin-top: 5px;
-  font-size: 11px;
+.visitor-map-link img.is-loaded {
+  position: relative;
+  opacity: 1;
+}
+.visitor-map-link:has(img.is-loaded) .visitor-map-preview {
+  display: none;
 }

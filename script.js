@@ -26,6 +26,14 @@
   });
   const scholar=data.links.find(item=>item.label==='Google Scholar');if(scholar)document.getElementById('full-scholar-list').href=scholar.href;
   document.querySelector('[data-contact-link]').href=`mailto:${data.email}`;
+  const visitorMapImage = document.getElementById('visitor-map-image');
+  if (visitorMapImage) {
+    const showVisitorMap = () => {
+      if (visitorMapImage.naturalWidth > 0) visitorMapImage.classList.add('is-loaded');
+    };
+    visitorMapImage.addEventListener('load', showVisitorMap, { once: true });
+    if (visitorMapImage.complete) showVisitorMap();
+  }
   data.about.forEach(t=>{const p=make('p');p.innerHTML=t;document.getElementById('about-content').append(p);});
   const dialog=document.querySelector('.figure-dialog'),preview=document.getElementById('figure-preview');
   document.querySelector('.figure-close').addEventListener('click',()=>dialog.close());
