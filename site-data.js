@@ -32,7 +32,7 @@ window.siteData = {
       topics: ["Cross-View Geo-Localization"],
       title: "Beyond Invariance: Learning the Geographic Core for Generalizable Cross-View Geo-Localization",
       authors: "Hongyang Zhang, Maonan Wang, Hongrui Yin, Ziyi Wang, Man On Pun",
-      venue: "ICLR 2027 (Accepted)",
+      venue: "ICLR 2027 (Accepted, CCF-A)",
       year: "2027",
       type: "Conference",
       selected: true,
