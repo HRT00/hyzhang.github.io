@@ -8,7 +8,7 @@ window.siteData = {
   email: "hongyangzhang1@link.cuhk.edu.cn",
   avatarText: "HZ",
   avatarImage: "images/hongyang-zhang.webp",
-  lastUpdated: "December 10, 2026",
+  lastUpdated: "December 17, 2026",
   interests: [
     "Visual-Language Navigation",
     "Multi-modal Perception & Reasoning",
@@ -25,6 +25,19 @@ window.siteData = {
     " Previously, I was a Master student at Xiamen University (XMU) with <a href=\"https://xmu-smartdsp.github.io/\"><strong>SmartDSP</strong></a>, supervised by <a href=\"https://scholar.google.com/citations?user=FN2F7ZYAAAAJ&hl=en\"><strong>Prof. Xinghao Ding</strong></a>. I also conducted a research internship about Smart City@Terminus in 2024, collaborating with <a href=\"https://scholar.google.com/citations?user=6G-l4o0AAAAJ&hl=en&oi=ao\"><strong>Prof. Xian-Sheng Hua</strong></a> (IEEE Fellow).",
   ],
   publications: [
+    {
+      image: "images/publications/geocore-motivation.png",
+      imageAlt: "GeoCore motivation and overview, illustrating how scene semantics and regional structure support cross-view retrieval",
+      topics: ["Cross-View Geo-Localization"],
+      title: "Beyond Invariance: Learning the Geographic Core for Generalizable Cross-View Geo-Localization",
+      authors: "Hongyang Zhang, Maonan Wang, Hongrui Yin, Ziyi Wang, Man On Pun",
+      venue: "ICLR 2027 (Accepted)",
+      year: "2027",
+      type: "Conference",
+      selected: true,
+      description: "GeoCore combines scene semantics with regional structure to distinguish visually similar places and improve generalization in cross-view geo-localization.",
+      link: "https://openreview.net/pdf?id=2VbuAtyijM"
+    },
     {
       image: "images/publications/gear-framework.png",
       imageLayout: "large-thumbnail",
@@ -129,6 +142,7 @@ window.siteData = {
     }
   ],
   news: [
+    { date: "2026-12", icon: "🎉", text: "[GeoCore](https://openreview.net/pdf?id=2VbuAtyijM) (Generalizable Cross-View Geo-Localization) was accepted by [ICLR 2027](https://iclr.cc/Conferences/2027)." },
     { date: "2026-12", icon: "🎉", text: "Four papers were accepted by [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/), including two papers (RSGeo and GEAR) on Cross-View Geo-Localization." },
     {date: "2026-09", icon: "🚀", text: "We have released a [&nbsp;Repository](https://github.com/ISChenawei/Awesome-Cross-View-Geo-localization) about Awesome Cross-View Geo-Localization"},
     { date: "2026-08", icon: "🎊", text: "One paper about Generalizable Vehicle ReID was accepted by IEEE TIP journal." },
