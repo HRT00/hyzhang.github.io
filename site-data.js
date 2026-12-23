@@ -143,9 +143,8 @@ window.siteData = {
     }
   ],
   news: [
-    { date: "2026-12", icon: "🎉", text: "Two papers, one on remote sensing semantic segmentation and the other on medical visual question answering (VQA), were selected for oral presentation at [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)." },
+    { date: "2026-12", icon: "🎉", text: "Four papers were accepted at [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/), including RSGeo and GEAR. The papers on remote sensing semantic segmentation and medical image VQA were selected for oral presentation." },
     { date: "2026-12", icon: "🎉", text: "[GeoCore](https://openreview.net/pdf?id=2VbuAtyijM) (Generalizable Cross-View Geo-Localization) was accepted by [ICLR 2027](https://iclr.cc/Conferences/2027)." },
-    { date: "2026-12", icon: "🎉", text: "Four papers were accepted by [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/), including two papers (RSGeo and GEAR) on Cross-View Geo-Localization." },
     {date: "2026-09", icon: "🚀", text: "We have released a [&nbsp;Repository](https://github.com/ISChenawei/Awesome-Cross-View-Geo-localization) about Awesome Cross-View Geo-Localization"},
     { date: "2026-08", icon: "🎊", text: "One paper about Generalizable Vehicle ReID was accepted by IEEE TIP journal." },
     { date: "2026-07", icon: "🎊", text: "Two papers about LLM4Radar were accepted by IEEE TMC and TAES journals." },
